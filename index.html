@@ -1,1 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Água Sustentável - Agrinho 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+    <!-- Botão de Acessibilidade Fixo -->
+    <div class="botao-acessibilidade" id="botaoAcessibilidade">
+        <button id="btnAumentarFonte" aria-label="Aumentar fonte">A+</button>
+        <button id="btnDiminuirFonte" aria-label="Diminuir fonte">A-</button>
+        <button id="btnAltoContraste" aria-label="Alto contraste">🌓</button>
+    </div>
+
+    <!-- Cabeçalho do Site -->
+    <header>
+        <div class="container">
+            <h1>💧 Água Sustentável</h1>
+            <p class="subtitulo">Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente</p>
+        </div>
+    </header>
+
+    <!-- Menu de Navegação -->
+    <nav>
+        <div class="container">
+            <ul class="menu">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#problema">Problema</a></li>
+                <li><a href="#solucoes">Soluções</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+                <li><a href="#conclusao">Conclusão</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Conteúdo Principal -->
+    <main>
+        <div class="container">
+
+            <!-- SEÇÃO 1: INÍCIO -->
+            <section id="inicio" class="secao">
+                <article>
+                    <h2>🌊 Bem-vindo ao site Água Sustentável!</h2>
+                    <p>A água é o recurso mais precioso do nosso planeta. Na agricultura, ela é essencial para produzir os alimentos que chegam à sua mesa. Mas você sabia que o uso incorreto da água e a poluição dos rios ameaçam esse recurso vital?</p>
+                    <p>Nosso objetivo é <strong>conscientizar, informar e ensinar</strong> formas simples de cuidar da água, economizar e preservar os rios. Explore o site, aprenda e depois teste seus conhecimentos no nosso quiz interativo!</p>
+                    <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&auto=format" alt="Paisagem com rio e natureza preservada" class="imagem-destaque">
+                    <p class="credito-imagem">Imagem: Rio preservado - essencial para a agricultura sustentável</p>
+                </article>
+            </section>
+
+            <!-- SEÇÃO 2: PROBLEMA -->
+            <section id="problema" class="secao">
+                <article>
+                    <h2>⚠️ O problema: uso incorreto da água e poluição dos rios</h2>
+                    <p>No Brasil e no mundo, a agricultura consome cerca de <strong>70% de toda água doce</strong> utilizada pelo ser humano. Infelizmente, grande parte dessa água é desperdiçada por sistemas de irrigação ineficientes e falta de planejamento.</p>
+                    <p>Além disso, a <strong>poluição dos rios</strong> com agrotóxicos, esgoto e resíduos industriais afeta diretamente a qualidade da água para consumo humano e animal, além de prejudicar a vida aquática e a produção agrícola.</p>
+                    <h3>Dados importantes:</h3>
+                    <ul class="lista-dados">
+                        <li>💧 Até 50% da água usada na irrigação é desperdiçada em sistemas antigos</li>
+                        <li>🌊 Mais de 80% dos rios brasileiros sofrem com algum nível de poluição</li>
+                        <li>🚰 1 em cada 3 pessoas no mundo não tem acesso à água potável de qualidade</li>
+                    </ul>
+                </article>
+            </section>
+
+            <!-- SEÇÃO 3: SOLUÇÕES -->
+            <section id="solucoes" class="secao">
+                <article>
+                    <h2>🌱 Soluções sustentáveis para cuidar da água</h2>
+                    <p>Pequenas atitudes podem fazer uma grande diferença! Confira algumas formas de economizar água e preservar os rios:</p>
+                    
+                    <div class="grid-solucoes">
+                        <div class="card-solucao">
+                            <h3>💧 Irrigação por gotejamento</h3>
+                            <p>Economiza até 60% de água em comparação com a irrigação tradicional.</p>
+                        </div>
+                        <div class="card-solucao">
+                            <h3>🌧️ Captação de água da chuva</h3>
+                            <p>Armazene água da chuva para usar na limpeza e irrigação.</p>
+                        </div>
+                        <div class="card-solucao">
+                            <h3>🌿 Plantio direto e cobertura do solo</h3>
+                            <p>Reduz a evaporação e mantém a umidade por mais tempo.</p>
+                        </div>
+                        <div class="card-solucao">
+                            <h3>🚯 Não poluir os rios</h3>
+                            <p>Não jogue lixo, esgoto ou produtos químicos nos cursos d'água.</p>
+                        </div>
+                        <div class="card-solucao">
+                            <h3>💚 Reuso de água</h3>
+                            <p>Água da lavagem de alimentos pode ser reutilizada para plantas.</p>
+                        </div>
+                        <div class="card-solucao">
+                            <h3>📊 Monitoramento da qualidade</h3>
+                            <p>Analise a água periodicamente para evitar contaminações.</p>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <!-- SEÇÃO 4: QUIZ INTERATIVO -->
+            <section id="quiz" class="secao">
+                <article>
+                    <h2>🎯 Quiz da Sustentabilidade Hídrica</h2>
+                    <p>Teste seus conhecimentos sobre o uso consciente da água! Responda as 5 perguntas abaixo e veja sua pontuação.</p>
+                    
+                    <div id="quiz-container">
+                        <!-- As perguntas serão inseridas via JavaScript -->
+                    </div>
+                    
+                    <div id="resultado-quiz" class="resultado"></div>
+                </article>
+            </section>
+
+            <!-- SEÇÃO 5: CONCLUSÃO -->
+            <section id="conclusao" class="secao">
+                <article>
+                    <h2>💚 Conclusão: A água é o futuro!</h2>
+                    <p>Como vimos, a água é essencial para a agricultura, para o meio ambiente e para a nossa sobrevivência. O tema do Concurso Agrinho 2026 - <strong>"Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente"</strong> - nos convida a refletir sobre a importância de produzir alimentos sem destruir a natureza.</p>
+                    <p>Você pode fazer a diferença! Compartilhe este conhecimento com sua família, sua escola e sua comunidade. Juntos, podemos construir um futuro com água limpa, rios vivos e agricultura sustentável.</p>
+                    <p class="mensagem-final"><strong>💧 Pequenas ações hoje garantem um amanhã com água para todos!</strong></p>
+                </article>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <p>Projeto desenvolvido para o Concurso Agrinho 2026</p>
+            <p>🌱 Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente</p>
+            <p>© 2026 - Água Sustentável | Isadora Flores de Andrade</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
